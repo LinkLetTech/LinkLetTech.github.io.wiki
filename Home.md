@@ -1,0 +1,2 @@
+Welcome to the LinkLetTech.github.io wiki!
+This is me just using GitHub to host websites for projects. For those of you interested the splash folder is for a fayre my group has a stall in. Tests is just me testing code that I mainly found online and at other GitHub repository's.
